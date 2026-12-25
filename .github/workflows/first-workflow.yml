@@ -1,0 +1,21 @@
+
+name: My First GitHub Actions
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome Message
+        run: echo "Hello! My First CI/CD Pipeline"
+
+      - name: Check Current Date
+        run: date
+
+      - name: Check Runner
+        run: echo "GitHub Actions Runner is Working"
