@@ -1,1 +1,1 @@
-Application is working correctly
+BUG: Application is broken
