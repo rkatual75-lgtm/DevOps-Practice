@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Welcome to DevOps Main
+=======
+Welcome to DevOps Main Branch
+>>>>>>> main
