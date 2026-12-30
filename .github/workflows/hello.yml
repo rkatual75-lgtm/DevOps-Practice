@@ -1,0 +1,18 @@
+name: My First GitHub Actions
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome Message
+        run: echo "Hello DevOps Engineer!"
+
+      - name: Check GitHub Actions
+        run: echo "My First CI Pipeline is Running Successfully!"
