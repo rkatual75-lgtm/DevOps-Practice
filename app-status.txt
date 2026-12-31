@@ -1,1 +1,1 @@
-Application Status: ERROR
+Application Status: WORKING - BUG FIXED
