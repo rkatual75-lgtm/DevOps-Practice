@@ -1,0 +1,3 @@
+[submodule "DevOps-Submodule-Demo"]
+	path = DevOps-Submodule-Demo
+	url = https://github.com/rkatual75-lgtm/DevOps-Submodule-Demo.git
